@@ -4,96 +4,100 @@ For constructors, destructors, and interruptors, the linker generates a table of
 |+ '''Constructors'''
 ! priority !! function !! platform
 |-
-| 30 || initcurunit   || cbm
+| 30 || initcurunit     || cbm
 |-
-| 27 || pm_init       || atari
+| 27 || pm_init         || atari
 |-
-| 26 || detect        || atari
+| 26 || detect          || atari
 |-
-| 25 || initdostype   || apple2
+| 25 || initdostype     || apple2
 |-
-| 25 || initmainargs  || atari
+| 25 || initmainargs    || atari
 |-
-| 25 || initstkchk    || runtime
+| 25 || initstkchk      || runtime
 |-
-| 24 || __getdefdev   || atari
+| 24 || __getdefdev     || atari
 |-
-| 24 || initheap      || common
+| 24 || initheap        || common
 |-
-| 24 || initmainargs  || apple2, atmos, c16, c128, c64, cbm510, cbm610, geos, lynx, nes, pet, plus4, sim6502, vic20
+| 24 || initmainargs    || apple2, atmos, c16, c128, c64, cbm510, cbm610, geos, lynx, nes, pet, plus4, sim6502, vic20
 |-
-| 11 || initreboot    || apple2
+| 11 || initreboot      || apple2
 |-
-| 10 || irq_init      || runtime
+| 10 || irq_init        || runtime
 |-
-|  9 || initostype    || apple2
+|  9 || initostype      || apple2
 |-
-|  8 || soft80_init   || c64
+|  8 || soft80_init     || c64
 |-
-|  8 || soft80mono_init   || c64
+|  8 || soft80mono_init || c64
 |-
-|  7 || cwd_init      || common
+|  7 || cwd_init        || common
 |-
-|  7 || disable_caps  || atmos
+|  7 || disable_caps    || atmos
 |-
-|  7 || env_init      || common
+|  7 || env_init        || common
 |-
-|  7 || init_clock    || lynx
+|  7 || init_clock      || lynx
 |-
-|  7 || init_pointer  || geos
+|  7 || init_pointer    || geos
 |-
-|  7 || initcgetc     || atmos, c128, osic1p
+|  7 || initcgetc       || atmos, c128, osic1p
 |-
-|  7 || initclock     || pce
+|  7 || initclock       || pce
 |-
-|  7 || initconio     || apple2, atari5200, creativision, gamate, nes, pce
+|  7 || initconio       || apple2, atari5200, creativision, gamate, nes, pce
 |-
-|  7 || initiobuf     || apple2
+|  7 || initiobuf       || apple2
 |-
-|  7 || initkbd       || c16, plus4
+|  7 || initkbd         || c16, plus4
 |-
-|  7 || initmcb       || c128, c64, cbm510
+|  7 || initmcb         || c128, c64, cbm510
 |-
-|  7 || initprompt    || apple2
+|  7 || initprompt      || apple2
 |-
-|  7 || inittime      || c128, c64
+|  7 || inittime        || c128, c64
 |-
-|  7 || initscrsize   || geos
+|  7 || initscrsize     || geos
 |-
-|  7 || initstdin     || atmos, cbm
+|  7 || initstdin       || atmos, cbm
 |-
-|  7 || initstdout    || cbm
+|  7 || initstdout      || cbm
 |-
-|  7 || initvsync     || apple2
+|  7 || initvsync       || apple2
 |-
-|  7 ||raisefilelevel || apple2
+|  7 || raisefilelevel  || apple2
 |}
 
 {| class="wikitable"
 |+ '''Destructors'''
 ! priority !! function !! platform
 |-
-| 17 || doatexit      || common
+| 30 || updatedevnum        || cx16
 |-
-| 10 || irq_done      || runtime
+| 17 || doatexit            || common
 |-
-|  7 || _reset_brk    || apple2, atari, c128, c16, c64, pet, vic20
+| 10 || irq_done            || runtime
 |-
-|  7 || donecgetc     || c128
+|  7 || _ser_uninstall      || common
 |-
-|  7 || donekbd       || c16, plus4
+|  7 || _reset_brk          || apple2, atari, c128, c16, c64, pet, vic20
 |-
-|  7 || pm_down       || atari
+|  7 || donecgetc           || c128
 |-
-|  7 || restore_caps  || atmos
+|  7 || donekbd             || c16, plus4
 |-
-|  7 || setsyscursor  || cbm610
+|  7 || pm_down             || atari
 |-
-|  7 || soft80_shutdown  || c64
+|  7 || restore_caps        || atmos
 |-
-|  7 || soft80mono_shutdown  || c64
+|  7 || setsyscursor        || cbm610
 |-
-|  5 || closeallfiles || apple2, atari, cbm
+|  7 || soft80_shutdown     || c64
+|-
+|  7 || soft80mono_shutdown || c64
+|-
+|  5 || closeallfiles       || apple2, atari, cbm
 |}
 
 {| class="wikitable"
