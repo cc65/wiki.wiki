@@ -20,6 +20,8 @@
 
 Various native compilers existed, some of which are listed here. These are of historical interest mostly :)
 
+* (OSS) [cc64](https://github.com/pzembrod/cc64) is a modern take on a native compiler
+
 * AztecC (C64, Apple2)
 * Beebug C (BBC)
 * Deep Blue C (Atari)
