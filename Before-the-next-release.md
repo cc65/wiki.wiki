@@ -22,7 +22,7 @@ On this page we collect things to be done before the next release. When somethin
 * add a .cfg to produce retro replay images
 * add a sample that demonstrates the use of inline assembly
 * add all missing undocumented opcodes to the 6502X mode
-    * update sim65 with the undocumented opcodes
+    * ~update sim65 with the undocumented opcodes~
     * support sim65 in the vice testbench script, so we can run the CPU tests on it (at least porting lorenz tests should be straightforward, and good enough for what sim65 is trying to be)
 * make the build system less ambiguous (see [#1726](https://github.com/cc65/cc65/issues/1726))
     * the detected shell should not imply the target system
