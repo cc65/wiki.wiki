@@ -5,6 +5,7 @@
 
 # cross compilers
 
+* (OSS) [TiggerC](https://github.com/sillycowvalley/Hopper/tree/v1.0.0.83/Source/Languages/TiggerC) TiggerC is a minimal programming language designed for the Hopper 6502 SBC, including a VIA, an ACIA, and a serial I2C EEPROM. It combines the simplicity and performance of low-level programming with higher code density and type safety, tailored for embedded systems. The language syntax is familiar to C programmers, making it easy to learn and use.
 * (OSS) [Oscar64](https://github.com/drmortalwombat/oscar64) Optimizing Small memory C Compiler Assembler and Runtime for C64
 * (OSS) [KickC](https://gitlab.com/camelot/kickc) is a C-compiler for 6502-based platforms creating optimized and readable assembler code. The language is 95% standard C with a few limitations and a few extensions.
 * (OSS) [llvm-mos](https://github.com/llvm-mos)
