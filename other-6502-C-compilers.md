@@ -5,6 +5,9 @@
 
 # cross compilers
 
+* (OSS) [Amsterdam Compiler Kit](https://github.com/davidgiven/ack/) The Amsterdam Compiler Kit is a complete compiler toolchain consisting of
+front end compilers for a number of different languages, code generators, support libraries, and all the tools necessary to go from source code to
+executable on any of the platforms it supports.
 * (OSS) [TiggerC](https://github.com/sillycowvalley/Hopper/tree/v1.0.0.83/Source/Languages/TiggerC) TiggerC is a minimal programming language designed for the Hopper 6502 SBC, including a VIA, an ACIA, and a serial I2C EEPROM. It combines the simplicity and performance of low-level programming with higher code density and type safety, tailored for embedded systems. The language syntax is familiar to C programmers, making it easy to learn and use.
 * (OSS) [Oscar64](https://github.com/drmortalwombat/oscar64) Optimizing Small memory C Compiler Assembler and Runtime for C64
 * (OSS) [KickC](https://gitlab.com/camelot/kickc) is a C-compiler for 6502-based platforms creating optimized and readable assembler code. The language is 95% standard C with a few limitations and a few extensions.
