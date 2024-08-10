@@ -13,6 +13,12 @@ choose "Install" from the dialog box that appears when the command is not found.
 
 Since cc65 is very cleanly written, no additional configuration processes are needed. Once the necessary prerequisites are in place, start your terminal and proceed as described in [https://cc65.github.io/getting-started.html Getting Started].
 
+==== Homebrew ====
+ brew install cc65
+
+==== MacPorts ====
+ sudo port install cc65
+
 == Compatibility ==
 ==== OS X 10.11 "El Capitan" (i386) ====
 Building from source works 100% - tested
