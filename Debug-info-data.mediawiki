@@ -113,6 +113,8 @@ Each module has a main scope where all symbols live, that are specified outside 
 | The name of the output file, this segment was written to (may be empty)
 |-
 | The offset of the segment in the output file (only if name not empty)
+|-
+| The bank number of the segment's memory area
 |}
 
 It is also possible to retrieve the spans for sections (a section is the part of a segment that comes from one module). Since the main scope covers a whole module, and the main scope has spans assigned (if not empty), the spans for the main scope of a module are also the spans for the sections in the segments.
