@@ -114,7 +114,6 @@ We may add an addition section in the documentation, which is targetted at those
 
 * Debug info related (perhaps make a new page cc65-debuginfo.html for this)
 ** [[debug-info-overview|Overview]]
-** [[debug-info-data|Available information]]
 ** [[debug-info-module|Module usage and API calls]]
 
 * Library internals (most can probably go to cc65-intern.html)
