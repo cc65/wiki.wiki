@@ -28,6 +28,10 @@ For constructors, destructors, and interruptors, the linker generates a table of
 |-
 |  9 || initostype      || apple2
 |-
+|  8 || initmachinetype || apple2
+|-
+|  8 || calibrate_tv    || apple2
+|-
 |  8 || soft80_init     || c64
 |-
 |  8 || soft80mono_init || c64
@@ -47,6 +51,12 @@ For constructors, destructors, and interruptors, the linker generates a table of
 |  7 || initclock       || pce
 |-
 |  7 || initconio       || apple2, atari5200, creativision, gamate, nes, pce
+|-
+|  7 || detect80cols    || apple2
+|-
+|  7 || initboxchars    || apple2
+|-
+|  7 || init_mousetv    || apple2
 |-
 |  7 || initiobuf       || apple2
 |-
