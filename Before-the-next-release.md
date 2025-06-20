@@ -1,9 +1,14 @@
 On this page we collect things to be done before the next release. When something was done it is ~striked out~. After a release, the page will be whiped from all issues that were striked out (ideally all).
 
-* move all Wiki pages that fit into Contributing.md or the Documentation
-* make Contributing.md more complete
+Since the question comes up frequently recently, the main show stoppers right now are:
+
 * ~make the github action(s) build the documentation and upload it to the webpage~
 * make a github action that produces a release
+
+additionally, the follow would be nice to have:
+
+* move all Wiki pages that fit into Contributing.md or the Documentation
+* make Contributing.md more complete
 * come up with a good way to handle external contributions to the wiki (see [#2062](https://github.com/cc65/cc65/issues/2062))
 * ~fix [#1670](https://github.com/cc65/cc65/issues/1670):~
     * ~make the compiler define some macro depending on selected standard~
@@ -17,9 +22,6 @@ On this page we collect things to be done before the next release. When somethin
     * create a github action that will pull this repo and compile all the files
 * create a style rule for "indent" (or similar program(s))
 * ~fix issue [#1538](https://github.com/cc65/cc65/issues/1538) - ANDing a non constant expression with a constant expression should make the size of the expression known to the assembler~
-* add a .cfg to produce easyflash images
-    * add a sample program that uses it, with banking routines
-* add a .cfg to produce retro replay images
 * add a sample that demonstrates the use of inline assembly
 * add all missing undocumented opcodes to the 6502X mode
     * ~update sim65 with the undocumented opcodes~
@@ -28,6 +30,12 @@ On this page we collect things to be done before the next release. When somethin
     * the detected shell should not imply the target system
     * cross-compile should not imply the target system
     * it should be possible to override any autodetected behaviour
+
+and these are just my pet peeves:
+
+* add a .cfg to produce easyflash images
+    * add a sample program that uses it, with banking routines
+* add a .cfg to produce retro replay images
 * fix/test the old retro replay emd driver
     * [PR](https://github.com/cc65/cc65/pull/1509) with WIP code
 * add code for 2/3 button joystick to standard c64 driver at least, see [#1752](https://github.com/cc65/cc65/issues/1752)
