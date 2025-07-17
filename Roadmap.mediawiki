@@ -47,14 +47,3 @@ The C standard allows setting errno, raising an exception, or just ignoring the 
 [http://codebase64.org/doku.php?id=base:floating_point_routines_for_the_6502 Steve Wozniak's implementation]
 
 [https://github.com/mrdudz/cc65-floatlib cc65-floatlib] is "a naive approach for using kernal floating point numbers on C64, while using IEEE float values at application level"
-
-== C99 support ==
-so far
-* ctype.h: isblank()
-* stdbool.h
-* C99 variadic macro
-* _Pragma()
-* time.h: strftime() %F
-
-=== long long ===
-TBD
